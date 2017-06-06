@@ -1,3 +1,3 @@
 - [Home](https://github.com/kTindalland/ToMeToUtils/wiki)
-- Classes
+- [Classes](https://github.com/kTindalland/ToMeToUtils/wiki/Classes)
 - Functions
